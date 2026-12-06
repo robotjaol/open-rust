@@ -7,7 +7,7 @@
 **A production-oriented starterpack for native Rust desktop applications.**
 
 egui/eframe UI on a headless, tested Rust core: SQLite storage, background tasks, layered
-settings, a design system, a security foundation, and packaging scripts.
+settings, a design system, a security foundation, and packaging scripts. [robtojaol]
 
 [![CI](https://github.com/robotjaol/open-rust/actions/workflows/ci.yml/badge.svg)](https://github.com/robotjaol/open-rust/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)
